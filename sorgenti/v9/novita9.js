@@ -1,5 +1,6 @@
 /* ================= v9: le novità dell'aggiornamento del mese ================= */
-const NOV9={k:'2026-11f',t:'Novità della settimana',l:[
+const NOV9={k:'2026-11g',t:'Novità della settimana',l:[
+  ['🎄','Calendario dell\'Avvento','Dal 1° al 24 dicembre, ogni giorno nel telefono si apre una casella con un regalino. Il 24 c\'è il grande regalo di Natale!'],
   ['🎯','Freccette','Nuovo gioco nella Sala giochi: tira le freccette quando il mirino è sul centro rosso. Fai centro e vinci 50 punti!'],
   ['🏅','Medaglie delle consegne','Più consegne fai in tempo, più medaglie vinci: bronzo, argento, oro, diamante e la corona! Ogni medaglia ti regala dei soldi. Le trovi nel telefono, app «Medaglie».'],
   ['📦','Nuove missioni','Ora anche la Dottoressa Neri, la Signora Anna in biblioteca, Davide al cinema e i commessi ti danno consegne a tempo: chiedi «hai una missione?»'],
